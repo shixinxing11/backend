@@ -14,7 +14,7 @@ public class StudentController {
     public StudentController(StudentService service) { this.service = service; }
 
     @GetMapping
-    public List<Student> list() { return service.list(); }
+    public List<Student> list() throws Exception { return service.list(); }
 
     @GetMapping("/{id}")
     public Student get(@PathVariable Long id) { return service.get(id); }
@@ -26,5 +26,5 @@ public class StudentController {
     public Student update(@PathVariable Long id, @RequestBody Student s) { return service.update(id, s); }
 
     @DeleteMapping("/{id}")
-    public void delete(@PathVariable Long id) { service.delete(id); }
+    public void delete(@PathVariable Long id) throws Exception { service.delete(id); }
 }
