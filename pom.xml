@@ -96,7 +96,6 @@
                 <version>${spring-boot.version}</version>
                 <configuration>
                     <mainClass>lab.backend.BackendApplication</mainClass>
-                    <skip>true</skip>
                 </configuration>
                 <executions>
                     <execution>
